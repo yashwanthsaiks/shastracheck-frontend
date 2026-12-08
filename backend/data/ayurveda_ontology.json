@@ -1,0 +1,128 @@
+{
+    "concepts": {
+        "CONCEPT_GUDUCHI": [
+            "guduchi",
+            "guduci",
+            "amrita",
+            "amrta",
+            "giloy",
+            "chinnaruha",
+            "tinospora cordifolia",
+            "t. cordifolia"
+        ],
+        "CONCEPT_ASHWAGANDHA": [
+            "ashwagandha",
+            "asvagandha",
+            "withania somnifera",
+            "w. somnifera",
+            "indian ginseng",
+            "winter cherry"
+        ],
+        "CONCEPT_TURMERIC": [
+            "haridra",
+            "curcuma longa",
+            "c. longa",
+            "turmeric",
+            "curcumin",
+            "curcuminoids"
+        ],
+        "CONCEPT_AMALAKI": [
+            "amalaki",
+            "amlaki",
+            "amla",
+            "dhatri",
+            "phyllanthus emblica",
+            "emblica officinalis",
+            "indian gooseberry"
+        ],
+        "CONCEPT_BRAHMI": [
+            "brahmi",
+            "bacopa monnieri",
+            "b. monnieri",
+            "mandukaparni",
+            "centella asiatica",
+            "gotu kola"
+        ],
+        "CONCEPT_TRIPHALA": [
+            "triphala",
+            "haritaki",
+            "bibhitaki",
+            "terminalia chebula",
+            "terminalia bellirica"
+        ],
+        "CONCEPT_SHATAVARI": [
+            "shatavari",
+            "satavari",
+            "asparagus racemosus",
+            "a. racemosus"
+        ],
+        "CONCEPT_GUGGULU": [
+            "guggulu",
+            "guggul",
+            "commiphora wightii",
+            "commiphora mukul",
+            "guggulsterone"
+        ],
+        "CONCEPT_MADHUMEHA": [
+            "madhumeha",
+            "prameha",
+            "diabetes mellitus",
+            "type 2 diabetes",
+            "type 2 diabetes mellitus",
+            "t2dm",
+            "hyperglycemia",
+            "glycemic control"
+        ],
+        "CONCEPT_SANDHIVATA": [
+            "sandhivata",
+            "sandhigata vata",
+            "osteoarthritis",
+            "knee osteoarthritis",
+            "oa",
+            "joint degeneration"
+        ],
+        "CONCEPT_VATARAKTA": [
+            "vatarakta",
+            "gout",
+            "hyperuricemia"
+        ],
+        "CONCEPT_AGNI": [
+            "agni",
+            "jatharagni",
+            "digestive fire",
+            "metabolic fire"
+        ],
+        "CONCEPT_DOSHA_VATA": [
+            "vata",
+            "vatadosha",
+            "vata dosha"
+        ],
+        "CONCEPT_DOSHA_PITTA": [
+            "pitta",
+            "pittadosha",
+            "pitta dosha"
+        ],
+        "CONCEPT_DOSHA_KAPHA": [
+            "kapha",
+            "kaphadosha",
+            "kapha dosha"
+        ],
+        "CONCEPT_RASAYANA": [
+            "rasayana",
+            "rejuvenation",
+            "immunomodulator",
+            "immunomodulatory",
+            "adaptogen",
+            "adaptogenic",
+            "antioxidant"
+        ],
+        "CONCEPT_PANCHAKARMA": [
+            "panchakarma",
+            "vamana",
+            "virechana",
+            "basti",
+            "nasya",
+            "raktamokshana"
+        ]
+    }
+}

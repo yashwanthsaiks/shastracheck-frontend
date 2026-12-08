@@ -1,0 +1,12 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+httpx==0.28.1
+trafilatura==2.0.0
+indic-transliteration==2.3.68
+rapidfuzz>=3.12.0
+numpy==1.26.4
+sentence-transformers==3.3.1
+python-dotenv==1.0.1
+python-docx==1.2.0
+python-multipart==0.0.34

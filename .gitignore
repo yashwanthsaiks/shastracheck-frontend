@@ -1,0 +1,46 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python & FastAPI backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# HuggingFace / SentenceTransformers model cache (downloaded at runtime)
+.cache/
+huggingface/
+*.bin
+*.pt
+*.safetensors
+*.onnx
+
+# Frontend (Vite + React + TypeScript)
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+frontend/*.local
+node_modules/
+dist/
+build/
+.vite/
+*.local
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
